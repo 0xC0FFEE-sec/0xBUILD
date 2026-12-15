@@ -7,15 +7,15 @@ Printed on a **Creality Ender-3 V3 KE** running Klipper firmware.
 
 ## Parts List
 
-| Part | Quantity | Notes |
-|------|----------|-------|
-| Column | 4 | Vertical frame of the rack |
-| Bottom connector | 1 | Joins columns at the base |
-| Top connector | 1 | Joins columns at the top |
-| Panel 4U | 1 | Front/back panel, 4 rack units |
-| Panel 2U | 1 | Front/back panel, 2 rack units |
-| Vertical tray mount | 2 | Holds trays in vertical position |
-| Tray | 2 | SBC mounting trays |
+| File | Part | Qty |
+|------|------|-----|
+| `Structure-Col-4U.step` | Column (4U) | 4 |
+| `Structure-Cap-v2.step` | Top connector | 2 |
+| `Structure-Feet-Round-15mm.step` | Bottom feet (15mm) | 2 |
+| `Structure-Mid-Extender.step` | Vertical tray mount | 2 |
+| `Panel-4U-Solid.step` | Solid panel (4U) | 1 |
+| `Panel-2U-Solid.step` | Solid panel (2U) | 1 |
+| `Tray-0.5U-RPi4.step` | Raspberry Pi 4 tray (0.5U) | 2 |
 
 ## Hardware
 
@@ -23,13 +23,7 @@ Printed on a **Creality Ender-3 V3 KE** running Klipper firmware.
 
 ## Credits
 
-Original design by **World Maker** on Printables:  
-<!-- TODO: add link to the original project -->
-[WorldMaker Project](https://makerworld.com/it/models/1792250-microlab-2-mini-modular-home-server-rack#profileId-1910127)
-
-[GitHub Project](https://github.com/canberkdurmus/microlab-2)
-
-
+Original rack design: **[Microlab 2](https://github.com/canberkdurmus/microlab-2)** by [canberkdurmus](https://github.com/canberkdurmus)
 
 # My Setup
 
